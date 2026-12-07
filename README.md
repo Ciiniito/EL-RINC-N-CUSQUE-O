@@ -1,13 +1,13 @@
 # Sistema de Reservas — Restaurante "El Rincón Cusqueño"
 
-Prototipo en **Java 17+ (Swing) + MySQL 8** del proyecto del curso *Análisis y Diseño de Sistemas de Información* (UTP).
+Prototipo en **Java 25+ (Swing) + MySQL 8** del proyecto del curso *Análisis y Diseño de Sistemas de Información* (UTP).
 Gestiona clientes, mesas, usuarios y reservas con turnos de **120 minutos**, e impide que una mesa tenga dos reservas con horarios cruzados (RF12).
 
 ## 1. Requisitos
 
 | Programa | Versión |
 |---|---|
-| Java (JDK) | 17 o superior |
+| Java (JDK) | 25 o superior |
 | MySQL Server | 8.0 o superior (puerto 3306) |
 | Visual Studio Code | con *Extension Pack for Java* |
 | Maven | incluido en el Extension Pack (o instalado aparte) |
