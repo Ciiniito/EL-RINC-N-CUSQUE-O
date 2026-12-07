@@ -1,0 +1,5 @@
+# Copia este archivo como "db.properties" (en esta misma carpeta) y escribe tus datos de MySQL.
+# db.properties NO se sube a GitHub (esta en .gitignore).
+db.url=jdbc:mysql://localhost:3306/rincon_cusqueno?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Lima&characterEncoding=UTF-8
+db.usuario=root
+db.password=TU_CONTRASENA_DE_MYSQL

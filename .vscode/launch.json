@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Sistema de Reservas - El Rincón Cusqueño",
+            "request": "launch",
+            "mainClass": "pe.rinconcusqueno.Main",
+            "projectName": "sistema-reservas",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
